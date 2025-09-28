@@ -1,0 +1,6 @@
+.hero{display:grid;grid-template-columns:1.6fr .4fr;align-items:center;gap:24px}
+.h1{font-size:40px;line-height:1.1;margin:12px 0 8px}
+.p{color:var(--muted);max-width:54ch;margin:0 0 16px}
+.avatarWrap{display:flex;justify-content:center}
+.avatar{border-radius:50%;border:2px solid var(--brand)}
+@media (max-width:800px){ .hero{grid-template-columns:1fr} }
